@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+output/
+out/
+*.mp4
+*.wav
+.DS_Store
+# Private draft, not part of the published repo
+APPLICATION.md
