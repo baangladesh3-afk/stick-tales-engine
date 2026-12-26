@@ -88,6 +88,14 @@ docs/
   cover.jpg          # example cover frame
 ```
 
+## Development
+
+Smoke tests check that the package imports, the example story is well-formed, and the CLI answers `--help`. They run automatically on every push and pull request:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
 ## Contributing
 
 Bug reports, new backgrounds/props, character presets and story examples are very welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Please keep contributions original: don't submit other creators' characters, dialogue, music or artwork.
